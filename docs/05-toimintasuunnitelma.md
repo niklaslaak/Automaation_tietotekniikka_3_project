@@ -3,7 +3,7 @@
 ## Osallistujat ja kunkin osuus
 
 - Niklas Laak (`niklaslaak`): Kävin läpi vertaispalautetta, loin toimintasuunnitelma.md kansion, osallistuin kehityskohteiden valintaan ja kirjoitin toimintasuunnitelmaa.
-- Aatu Lepola (`aatulep`)
+- Aatu Lepola (`aatulep`) Vertauspalautteen läpikäynnin tuloksena loimme toimintasuunnitelman ja valitsimme järkevät ja tähän targettiin sopivat kehityskohteet.
 
 ## Palautteen analyysi ja kehityskohteiden tärkeysjärjestys
 
